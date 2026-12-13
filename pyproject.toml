@@ -1,8 +1,8 @@
 [project]
 name = "student-project"
 version = "0.1.0"
-description = "Replication of Lindo et al. (2010) - Academic Probation RDD Analysis"
-requires-python = ">=3.11"
+description = "Causal Inference in Email Marketing: Evaluating Selection Bias and Inverse Probability Weighting"
+requires-python = ">=3.11,<3.14"
 
 [tool.ruff]
 line-length = 88
@@ -11,9 +11,6 @@ target-version = "py311"
 [tool.ruff.lint]
 select = ["E", "F", "W", "I"]
 ignore = ["E501"]
-
-[tool.ruff.lint.isort]
-known-first-party = ["auxiliary"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
